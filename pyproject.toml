@@ -1,0 +1,17 @@
+[project]
+name = "tp02-nn-cnn-transformers"
+version = "0.1.0"
+description = "TP02: Neural Networks, CNN and Transformers"
+requires-python = ">=3.8"
+dependencies = [
+    "torch>=2.0.0",
+    "torchvision>=0.15.0",
+    "matplotlib>=3.7.0",
+    "scikit-learn>=1.0.0",
+    "numpy>=1.21.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
